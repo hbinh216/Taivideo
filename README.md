@@ -1,3 +1,12 @@
+# Cách chạy
+Tải extension trên gg: extension tải cookies bằng file json
+sau đó tải về và lưu tên file : cookies.json 
+bỏ vào folder này
+chạy câu lệnh ở terminal
+nhớ đổi link drive thành url dẫn tới video đó
+python gdrive_videoloader.py "https://drive.google.com/file/d/FILE_ID/view" --cookies ".\cookies.json"
+sau đó file output đổi tên và sửa lại nhớ có đuôi ".mp4"
+
 # GDrive VideoLoader
 
 **GDrive VideoLoader** is a Python-based tool to download videos from Google Drive effortlessly, **including those marked as _view-only_** (no download option). It supports resumable downloads, progress bars, parallel downloading, and various customization options for video fetching and downloading.
